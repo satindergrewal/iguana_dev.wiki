@@ -96,23 +96,22 @@ This output shows how long it is taking to download blockchain on system.
 
 The description of output is as follows:
 
-`d.171 -> Number of Ramchain Bundles`
+**d.171:** Number of Ramchain Bundles
 
-`h.386000 -> total blockhashes it knows about`
+**h.386000:** total blockhashes it knows about
 
-`i.386000 -> total block requests issued`
+**i.386000:** total block requests issued
 
-`r.385951 -> total blocks received`
+**r.385951:** total blocks received
 
-`E.171:400888 -> 171 bundle ramchains saved, 400888 total block requests (this is ~5% redundant requests)`
+**E.171:400888:** 171 bundle ramchains saved, 400888 total block requests (this is ~5% redundant requests)
 
-`M.45281 -> total mainchain verified`
+**M.45281:** total mainchain verified
 
-`long..389717 -> longest blockchain reported by peer`
+**long..389717:** longest blockchain reported by peer
 
-`time 17.27 -> 17.5 minutes elapsed to do the above`
+**time 17.27:** 17.5 minutes elapsed to do the above
 
-`files.529 -> number of tmp files remaining`
-
+**files.529:** number of tmp files remaining
 
 ### Adjusting Iguana parameters as per system performance
