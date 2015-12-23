@@ -1,6 +1,7 @@
 # Welcome to SuperNET Wiki
 
 # Iguana Developers Resources
+* Rules and Guidelines for Developers
 * [Getting Started](Getting-Started)
   * [Introduction to Iguana github repositories](Getting-Started#introduction-to-iguana-github-repositories)
   * [System Requirements](Getting-Started#system-requirements)
