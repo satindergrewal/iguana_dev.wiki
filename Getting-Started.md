@@ -88,7 +88,7 @@ To test Iguana's performance on system where it is installed you can use the fol
 
 `./iguana "{\"agent\":\"iguana\",\"method\":\"addcoin\",\"coin\":\"BTC\",\"active\":1}"`
 
-The above command will add Bitcoin to Iguana, and will start downloading Bitcoin's blockchain on system. Upon execution you'll start seeing rapid logs showing on screen with repeated output like following:
+The above command is a JSON formatted string. It will add Bitcoin to Iguana, and will start downloading Bitcoin's blockchain on system. Upon execution you'll start seeing rapid logs showing on screen with repeated output like following:
 
 `BTC.2  N[193] d.171 p.20 g.193 A.22 h.386000 i.386000 r.385951 E.171:400888 M.45281 long.389717 est.8 7.21GB time 17.27 files.529 Q.0 1`
 
@@ -115,3 +115,6 @@ The description of output is as follows:
 **files.529:** number of tmp files remaining
 
 ### Adjusting Iguana parameters as per system performance
+In case you are have lower internet bandwidth you can add and adjust some parameters to Iguana command line parameters. You can adjust the number of helpers (`numhelpers`) and number of peers (`numpeers`) JSON keys and values in Iguana command line. For this example, we'll set the conditions as 1 helper and max of 32 peers limit to connect to by the blockchain of coin we added. The updated JSON formatted command string will will look like this:
+
+`./iguana "{\"agent\":\"iguana\",\"method\":\"addcoin\",\"coin\":\"BTC\",\"active\":1,\"numhelpers\":1,\"numpeers\":32}"`
