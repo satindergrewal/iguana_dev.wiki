@@ -1,7 +1,10 @@
 # Welcome to SuperNET Wiki
 
 # Iguana Developers Resources
-* Rules and Guidelines for Developers
+* [Rules and Guidelines for Developers](Rules-and-Guidelines-for-Developers)
+  * [Rules](Rules-and-Guidelines-for-Developers#rules)
+  * [Guidelines](Rules-and-Guidelines-for-Developers#guidelines)
+* [Developer Support Resources](Developer-Support-Resources)
 * [Getting Started](Getting-Started)
   * [Introduction to Iguana github repositories](Getting-Started#introduction-to-iguana-github-repositories)
   * [System Requirements](Getting-Started#system-requirements)
