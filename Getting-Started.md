@@ -73,9 +73,37 @@ Or use the shell script provided with repository. Execute from the root of iguan
 If everything works fine, you'll find a new executable file named **iguana** under *iguana_dev* directory.
 
 ### Setting up environment to compile iguana binary for OS X
+todo
 
-## Testing Iguana
+## Testing Iguana Setup
+You can either test Google Chrome App or Iguana binary executable from command line. If you will be working on a GUI application developed on top of existing Iguana Chrome App, you only need to test Google Chrome App.
+
+Testing Iguana command line binary is optional. You can use command line iguana for debugging, performance tuning and troubleshooting purposes. For this getting started guide, we'll be using Iguana command line executable to test performance of Iguana on system it is installed.
+
+### Testing Iguana Chrome App
+To test, you need to run `tools/httpd.py` from the **iguana_dev** directory. This will start a localhost server at [http://127.0.0.1:7777](http://127.0.0.1:7777). Open this link in Google Chrome browser which you downloaded and installed from Developer's Channel. Visiting this link will show welcome page of Iguana. You can edit the HTML, JS and CSS files under iguana_dev directory and refresh the Iguana GUI in Google Chrome.
 
 ### Testing Iguana System Benchmarks
+To test Iguana's performance on system where it is installed you can use the following command:
+
+`./iguana "{\"agent\":\"iguana\",\"method\":\"addcoin\",\"coin\":\"BTC\",\"active\":1}"`
+
+The above command will add Bitcoin to Iguana, and will start downloading Bitcoin's blockchain on system. Upon execution you'll start seeing rapid logs showing on screen with repeated output like following:
+
+`BTC.2  N[193] d.171 p.20 g.193 A.22 h.386000 i.386000 r.385951 E.171:400888 M.45281 long.389717 est.8 7.21GB time 17.27 files.529 Q.0 1`
+
+This output shows how long it is taking to download blockchain on system.
+
+The description of output is as follows:
+
+`d.171 -> Number of Ramchain Bundles`
+`h.386000 -> total blockhashes it knows about`
+i.386000 -> total block requests issued
+r.385951 -> total blocks received
+E.171:400888 -> 171 bundle ramchains saved, 400888 total block requests (this is ~5% redundant requests)
+M.45281 -> total mainchain verified
+long..389717 -> longest blockchain reported by peer
+time 17.27 -> 17.5 minutes elapsed to do the above
+files.529 -> number of tmp files remaining
 
 ### Adjusting Iguana parameters as per system performance
