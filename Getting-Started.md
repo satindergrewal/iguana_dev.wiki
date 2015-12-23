@@ -1,5 +1,5 @@
 # Getting Started
-This document contains help new and experienced developers setting up Iguana, and getting started with it's development.
+This document contains help for new and experienced developers setting up Iguana, and getting started with it's development.
 
 ## Introduction to Iguana github repositories
 There are several Iguana repositories, which are divided according to it's development updates. Iguana's core developer [jl777](https://github.com/jl777) (James Lee) has his own official repository, where he pushes all updates of Iguana/SuperNET core. Iguana repositories are divided into three categories:
