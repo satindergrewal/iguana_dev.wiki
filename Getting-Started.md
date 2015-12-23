@@ -48,6 +48,30 @@ For Iguana's Front-End developer the must have browser is Google Chrome from Dev
 ### Setting up environment to compile iguana binary for Linux
 You can also compile Iguana as executable binary for your platform and use it to execute API calls through command line. For this example, we'll be using Ubuntu as an example Linux machine to setup development environment. 
 
+Make sure ubuntu machine is up to date. For that use command `sudo apt-get update` to update package manager database. Once updated, execute following command to install required packages:
+
+`sudo apt-get install git openssl libssl-dev curl`
+
+The above command will install git command line tool, openssl, libssl library files, curl library files. Installing git is optional, in case you are downloading a zip file directly from Github repository.
+
+Once you have the required dependences installed head over to the one of the repository mentioned at the starting of this page. For this example we'll be using **Iguana Developer** repository. You can either visit the Github link of Iguana Developer repository and download zip file from there, or make a clone of that repository using `git` command line tool. To make a clone of the repository use following command:
+
+`git clone https://github.com/SuperNETorg/iguana_dev`
+
+Once finished you will find a new directory named *iguana_dev* at the same place where you executed this command. Change directory over to iguana_dev:
+
+`cd iguana_dev`
+
+To compile executable binary of iguana you can either use the shell script provided in the repository or use following command:
+
+`gcc -o iguana *.c -lssl -lcrypto -lpthread -lcurl -lm`
+
+Or use the shell script provided with repository. Execute from the root of iguana_dev directory:
+
+`./m_unix`
+
+If everything works fine, you'll find a new executable file named **iguana** under *iguana_dev* directory.
+
 ### Setting up environment to compile iguana binary for OS X
 
 ## Testing Iguana
