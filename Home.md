@@ -10,7 +10,7 @@
     * [Setting up Google Chrome for Developers](Getting-Started#setting-up-google-chrome-for-developers)
     * [Setting up environment to compile iguana binary for Linux](Getting-Started#setting-up-environment-to-compile-iguana-binary-for-linux)
     * [Setting up environment to compile iguana binary for OS X](Getting-Started#setting-up-environment-to-compile-iguana-binary-for-os-x)
-  * [Testing Iguana](Getting-Started#testing-iguana)  
+  * [Testing Iguana Setup](Getting-Started#testing-iguana-setup)  
     * [Testing Iguana System Benchmarks](Getting-Started#testing-iguana-system-benchmarks)
     * [Adjusting Iguana parameters as per system performance](Getting-Started#adjusting-iguana-parameters-as-per-system-performance)
 * Desktop App SDK
