@@ -40,11 +40,15 @@ This repository is with better and latest look & feel based GUI, with packaged C
  - curl
 
 ## Setting up Development Environment
+Setting up Development Environment consists of Iguana for Front-End GUI and for command line, in case you would be developing/testing Iguana using command line API calls.
 
 ### Setting up Google Chrome for Developers
+For Iguana's Front-End developer the must have browser is Google Chrome from Developer's Channel. Please follow this [link](https://www.chromium.org/getting-involved/dev-channel) to download Google Chrome for your OS by going to **Dev Channel**.
 
 ### Setting up environment to compile iguana binary for Linux
+You can also compile Iguana as executable binary for your platform and use it to execute API calls through command line. For this example, we'll be using Ubuntu as an example Linux machine to setup development environment. 
 
+### Setting up environment to compile iguana binary for OS X
 
 ## Testing Iguana
 
