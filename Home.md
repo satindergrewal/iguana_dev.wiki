@@ -1,7 +1,7 @@
 # Welcome to SuperNET Wiki
 
 # Iguana Developers Resources
-* Getting Started
+* [Getting Started](Getting-Started)
 * Desktop App SDK
 * Mobile App SDK
   * Android
