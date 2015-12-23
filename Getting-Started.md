@@ -1,18 +1,20 @@
 # Getting Started
 
-# System Requirements
+## System Requirements
 
-## Hardware Requirements
+### Hardware Requirements
 
-## Software Requirements
+### Software Requirements
 
-# Setting up Development Environment
+## Setting up Development Environment
 
-## Setting up Google Chrome for Developers
+### Setting up Google Chrome for Developers
 
-## Setting up environment to compile iguana binary for Linux
+### Setting up environment to compile iguana binary for Linux
 
 
-# Testing Iguana
+## Testing Iguana
 
-## Testing Iguana System Benchmarks
+### Testing Iguana System Benchmarks
+
+### Adjusting Iguana parameters as per system performance
