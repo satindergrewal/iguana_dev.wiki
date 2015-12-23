@@ -115,6 +115,6 @@ The description of output is as follows:
 **files.529:** number of tmp files remaining
 
 ### Adjusting Iguana parameters as per system performance
-In case you are have lower internet bandwidth you can add and adjust some parameters to Iguana command line parameters. You can adjust the number of helpers (`numhelpers`) and number of peers (`numpeers`) JSON keys and values in Iguana command line. For this example, we'll set the conditions as 1 helper and max of 32 peers limit to connect to by the blockchain of coin we added. The updated JSON formatted command string will will look like this:
+In case you have lower internet bandwidth you can add and adjust some parameters to Iguana command line parameters. You can adjust the number of helpers (`numhelpers`) and number of peers (`numpeers`) JSON keys and values in Iguana command line. For this example, we'll set the conditions as 1 helper and max of 32 peers limit to connect to by the blockchain of coin we added. The updated JSON formatted command string will will look like this:
 
 `./iguana "{\"agent\":\"iguana\",\"method\":\"addcoin\",\"coin\":\"BTC\",\"active\":1,\"numhelpers\":1,\"numpeers\":32}"`
